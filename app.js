@@ -176,4 +176,20 @@ function administrarParqueadero() {
     }
 
     
+function iniciarSistemaParqueadero() {
+
+    if (verificarIngresoParqueadero() === true) {
+
+        administrarParqueadero();
+
+    } else {
+
+        alert("No fue posible ingresar al parqueadero.");
+
+    }
+
+}
+
+iniciarSistemaParqueadero();
+
 }
